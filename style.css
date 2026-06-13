@@ -1,0 +1,73 @@
+/*Global style*/
+body {
+    background-color: white;
+    /*couleur géneral du fond*/
+    text-align: center;
+    /*alignement de texte*/
+    border-radius: 30px;
+    margin-top: 20px;
+}
+/*img style*/
+img {
+    border-radius: 30px;
+    border:1px solid white ;
+    margin: 20px auto;
+    margin-top: 20px;
+}
+img:hover {
+    transform: scale(1.3);
+}
+/* style lien*/
+a {
+    color: black;
+    padding: 12px 20px;
+    font-weight: normal;
+    border-radius: 30px;
+    background-color: aqua;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+a:hover {
+    background-color: black;
+    color: aqua;
+    box-shadow: 0 0 15px black;
+}
+h1 {
+   background: linear-gradient(
+    to right,red,orange,yellow,green,blue,indigo,violet
+   );
+   -webkit-background-clip: text;
+   -webkit-text-fill-color: transparent;
+   font-size: 30px;
+   font-weight: bold;
+}
+/* la stylisation de paragraphe*/
+p {
+   color: black;
+   /*couleur du paragraphe*/
+   font-size: large; 
+   /*taille du texte*/
+   font-weight: bold;
+   text-align: center;
+   /*l'allignement du texte*/
+   margin: 15px auto;
+   padding: 10px;
+   border-radius: 15px;
+   background-color: white;
+   /*la couleur du fond de texte*/
+   width: 15%;
+   box-shadow: 2px 4px 15px black;
+   /*la taille du dégradage et la couleur du dégrader*/
+   margin-top: 15px;
+   /* la duré de la transition du paragraphe*/
+   transition: 0.3s;
+}
+/*effet de transition sur le paragraphe*/
+p:hover {
+    background-color: white;
+    /*couleur du fond du dégrader*/
+    color: black;
+    /*couleur du dégradage*/
+    box-shadow: 0 0 15px black;
+}
